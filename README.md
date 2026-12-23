@@ -2,13 +2,13 @@
 
 用 SierraStudio 打开电脑上的 HTML 报告或演示文稿，直接在页面上改文字、换图片、拖动组件。编辑完成后，可以保存为 HTML，或导出为 PDF 和 PowerPoint。
 
-## 下载 SierraStudio v1.0.1
+## 下载 SierraStudio v1.0.2
 
 | 你的电脑 | 下载安装包 |
 | :--- | :--- |
-| Windows 64 位 | **[↓ 下载 Windows 版（EXE）](https://github.com/poopoo5194379/sierra-studio-releases/releases/download/v1.0.1/SierraStudio-Setup-1.0.1.exe)** |
-| Mac · Apple 芯片（M 系列） | **[↓ 下载 Mac 版（Apple 芯片 · ZIP）](https://github.com/poopoo5194379/sierra-studio-releases/releases/download/v1.0.1/SierraStudio-1.0.1-mac-arm64-unsigned.app.zip)** |
-| Mac · Intel 处理器 | **[↓ 下载 Mac 版（Intel · ZIP）](https://github.com/poopoo5194379/sierra-studio-releases/releases/download/v1.0.1/SierraStudio-1.0.1-mac-x64-unsigned.app.zip)** |
+| Windows 64 位 | **[↓ 下载 Windows 版（EXE）](https://github.com/poopoo5194379/sierra-studio-releases/releases/download/v1.0.2/SierraStudio-Setup-1.0.2.exe)** |
+| Mac · Apple 芯片（M 系列） | **[↓ 下载 Mac 版（Apple 芯片 · ZIP）](https://github.com/poopoo5194379/sierra-studio-releases/releases/download/v1.0.2/SierraStudio-1.0.2-mac-arm64-unsigned.app.zip)** |
+| Mac · Intel 处理器 | **[↓ 下载 Mac 版（Intel · ZIP）](https://github.com/poopoo5194379/sierra-studio-releases/releases/download/v1.0.2/SierraStudio-1.0.2-mac-x64-unsigned.app.zip)** |
 
 **不确定 Mac 选哪一版？** 点击屏幕左上角的苹果菜单，打开「关于本机」。看到 Apple M 系列就选 Apple 芯片版，看到 Intel 就选 Intel 版。
 
